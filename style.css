@@ -1,0 +1,316 @@
+/* Navbar color theme */
+.navbar {
+  background-color: #002147 !important; /* Deep navy blue */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar-brand, .nav-link, .btn {
+  color: white !important;
+}
+.nav-link:hover {
+  color: #f8c146 !important; /* Golden hover effect */
+}
+.btn-primary {
+  background-color: #f8c146;
+  border: none;
+  color: #002147;
+}
+.btn-primary:hover {
+  background-color: #002147;
+  border-color: #f8c146;
+  /* color: #002147; */
+}
+.btn-outline-primary {
+  border-color: #f8c146;
+  color: #f8c146;
+}
+.btn-outline-primary:hover {
+  background-color: #f8c146;
+  color: #002147;
+}
+
+/* Home section with background image */
+.home-section {
+  background: url('School.png') no-repeat center center/cover;
+  height: 91vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.home-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+.home-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+.home-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.home-content p {
+  font-size: 1.2rem;
+}
+
+/* Faculty section */
+.faculty-section {
+  background-color: #f8f9fa;
+}
+.faculty-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.faculty-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.faculty-card img {
+  height: 320px;
+  object-fit: cover;
+}
+.text-primary{
+    color:#f8c146;
+}
+
+/* Admission section */
+.admission-section {
+  background-color: #f8f9fa;
+}
+
+.admission-section h2 {
+  color: #002147;
+}
+
+#admissionForm {
+  background-color: white;
+  border: 2px solid #f8c146;
+}
+
+#admissionForm .form-label {
+  color: #002147;
+}
+
+#admissionForm .btn-primary {
+  background-color: #f8c146;
+  border: none;
+  color: #002147;
+  font-weight: 600;
+}
+
+#admissionForm .btn-primary:hover {
+  background-color: #002147;
+  color: #fff;
+}
+
+#ackMessage {
+  border: 1px solid #f8c146;
+  background-color: #fff7e0;
+}
+/* Subjects section */
+.subjects-section {
+  background-color: #fff;
+}
+
+.subjects-section h2 {
+  color: #fff;
+}
+
+.subject-card {
+ background-color: #002147;
+ color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card i {
+  color: #f8c146;
+}
+p.subject-card-text {
+  color: #ddd;
+}
+/* Make all subject descriptions white */
+.subject-card p {
+  color: white !important;
+}
+.subject-card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.2);
+}
+.subject-card .card-body {
+  padding: 2rem 1rem;
+}
+
+.students-section .card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.3);
+}
+/* Students Section */
+.students-section {
+  background: url('students.jpg') no-repeat center center/cover; /* replace with your image path */
+  height: 80vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.students-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 33, 71, 0.7); /* dark navy blue overlay */
+  z-index: 1;
+}
+
+.students-section .content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.students-section h2 {
+  font-size: 2.5rem;
+}
+
+.students-section p {
+  font-size: 1.2rem;
+}
+/* Attendance Section */
+.attendance-section {
+  background: url('Attendance.jpg') no-repeat center center/cover; /* replace with your background image */
+  position: relative;
+  min-height: 80vh;
+}
+
+.attendance-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background: rgba(0, 33, 71, 0.8); navy overlay */
+  z-index: 1;
+}
+
+.attendance-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.attendance-section h2 {
+  font-size: 2.5rem;
+}
+
+.attendance-section p {
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+.table {
+  /* background: rgba(255, 255, 255, 0.1); */
+  border-radius: 10px;
+  overflow: hidden;
+}
+/* Exams Section - Table Style with Dark Background */
+.exams-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.8)),
+              url('exams.jpeg') no-repeat center center/cover;
+  min-height: 80vh;
+  color: white;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.exams-section .container {
+  z-index: 2;
+  position: relative;
+}
+
+.exams-section h2 {
+  color: #ffd700; /* golden yellow */
+}
+
+.exams-section p {
+  color: #f8f9fa;
+}
+
+.exams-section table {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.exams-section thead {
+  background-color: rgba(255, 215, 0, 0.9);
+  color: #000;
+}
+
+.exams-section td, 
+.exams-section th {
+  vertical-align: middle;
+  color: #fff;
+}
+
+.exams-section tbody tr:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+  transition: 0.3s;
+}
+/* Make the Exams table header darker */
+#exams table thead th {
+  background-color: #1a1a2e !important; /* dark navy */
+  color: #ffd700 !important; /* golden yellow text */
+  border-color: #ffd700 !important; /* golden border */
+  text-align: center;
+}
+/* Contact Section Styling */
+.contact-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+              url('contact-bg.jpg') no-repeat center center/cover;
+}
+
+.contact-section .form-control::placeholder {
+  color: #bbb;
+}
+
+.contact-section .form-control:focus {
+  box-shadow: 0 0 10px #ffd700;
+  border-color: #ffd700;
+}
+
+.contact-section h2 {
+  letter-spacing: 1px;
+}
+/* Bottom Footer */
+.bottom-footer {
+  background-color: #0b0f19; /* darker navy */
+  border-top: 1px solid #333;
+}
+
+.bottom-footer a:hover {
+  text-decoration: underline;
+}
+

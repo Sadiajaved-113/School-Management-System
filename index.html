@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oxford Heights School</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark shadow-sm px-3">
+    <a class="navbar-brand fw-bold" href="#">Oxford <span class="text-warning">Heights School</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link " href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="#faculty">Faculty</a></li>
+        <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+        <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#students">Students</a></li>
+        <li class="nav-item"><a class="nav-link" href="#attendance">Attendance</a></li>
+        <li class="nav-item"><a class="nav-link" href="#exams">Exams</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="d-flex">
+        <button class="btn btn-primary me-2">Signup</button>
+        <button class="btn btn-outline-primary">Login</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section class="home-section">
+    <div class="home-content">
+      <h1>Our Mission</h1>
+      <p>At Oxford Heights School, we empower students with quality education, innovation, and moral values.  
+      We strive to build confident learners ready to lead and make a difference in the world.</p>
+    </div>
+  </section>
+
+  <!-- Faculty Section -->
+  <section id="faculty" class="faculty-section py-5">
+    <div class="container text-center">
+     <<h2 class="text-center mb-4 fw-bold" style="color: #f8c146;">Meet Our Faculty</h2>
+      <!-- <h2 class="mb-4 fw-bold text-primary">Meet Our Faculty</h2> -->
+      <p class="mb-5 text-muted">Our dedicated faculty members bring experience, passion, and commitment to inspire excellence in every student.</p>
+      
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher1.jpg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr. Sarah Johnson</h5>
+              <p class="text-muted">Head of Science Department</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher2.jpeg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Mr. James Carter</h5>
+              <p class="text-muted">Mathematics Professor</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher3.jpg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Ms. Emma Williams</h5>
+              <p class="text-muted">English Literature Teacher</p>
+            </div>
+          </div>
+        </div>
+
+          <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher4.jpg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Ms. Zara Noor</h5>
+              <p class="text-muted">Economics Teacher</p>
+            </div>
+          </div>
+        </div>
+
+         <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher5.jpg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr.John</h5>
+              <p class="text-muted">Geography Teacher</p>
+            </div>
+          </div>
+        </div>
+
+         <div class="col-md-4 mb-4">
+          <div class="card faculty-card shadow-lg border-0">
+            <img src="teacher6.jpg" class="card-img-top" alt="Faculty Member">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr. Harry</h5>
+              <p class="text-muted">Computer Science Teacher</p>
+            </div>
+          </div>
+        </div>
+
+        
+  </section>
+
+    <!-- Admission Section -->
+  <section id="admission" class="admission-section py-5">
+    <div class="container">
+       <<h2 class="text-center mb-4 fw-bold" style="color: #f8c146;">Admission Form</h2>
+      <p class="text-center text-muted mb-5">
+        Fill out the form below to apply for admission at Oxford Heights School.
+      </p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="admissionForm" class="p-4 rounded shadow bg-white">
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="dob" class="form-label fw-semibold">Date of Birth</label>
+              <input type="date" class="form-control" id="dob" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="contact" class="form-label fw-semibold">Contact Number</label>
+              <input type="tel" class="form-control" id="contact" placeholder="03xx-xxxxxxx" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="grade" class="form-label fw-semibold">Grade Level Applying For</label>
+              <select class="form-select" id="grade" required>
+                <option value="" selected disabled>Select Grade</option>
+                <option>Grade 6</option>
+                <option>Grade 7</option>
+                <option>Grade 8</option>
+                <option>Grade 9</option>
+                <option>Grade 10</option>
+                <option>Grade 11</option>
+                <option>Grade 12</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="address" class="form-label fw-semibold">Address</label>
+              <textarea class="form-control" id="address" rows="3" placeholder="Enter your address" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 mt-3">Submit Application</button>
+
+            <div id="ackMessage" class="alert alert-success mt-4 text-center d-none">
+             Thank you for applying. Please prepare for your admission test. You will receive further information via email.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects Offered Section -->
+<section id="subjects" class="subjects-section py-5">
+  <div class="container">
+    <<h2 class="text-center mb-4 fw-bold" style="color: #f8c146;">Subjects Offered</h2>
+
+
+    <p class="text-center text-muted mb-5">
+      At Oxford Heights School, we offer a wide range of academic subjects designed to build strong foundations for future success.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-calculator display-5 text-warning mb-3"></i>
+            <h5 class="fw-bold">Mathematics</h5>
+            <p class="text-muted">Develop analytical and problem-solving skills through engaging lessons in algebra, geometry, and statistics.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-eyedropper display-5 text-warning mb-3"></i>
+
+
+
+            <h5 class="fw-bold">Science</h5>
+            <p class="text-muted">Explore biology, chemistry, and physics to understand the natural world through experiments and discovery.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-book display-5 text-warning mb-3"></i>
+            <h5 class="fw-bold">English</h5>
+            <p class="text-muted">Improve language, communication, and literature appreciation skills through reading, writing, and speaking.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-globe display-5 text-warning mb-3"></i>
+            <h5 class="fw-bold">Social Studies</h5>
+            <p class="text-muted">Gain insight into history, geography, and civic responsibilities to become an informed global citizen.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-laptop display-5 text-warning mb-3"></i>
+            <h5 class="fw-bold">Computer Science</h5>
+            <p class="text-muted">Learn programming, digital literacy, and problem-solving with modern technologies and tools.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card subject-card shadow-sm border-0 h-100">
+          <div class="card-body text-center">
+            <i class="bi bi-brush display-5 text-warning mb-3"></i>
+            <h5 class="fw-bold">Art & Design</h5>
+            <p class="text-muted text-white">Encourage creativity and self-expression through painting, drawing, and design projects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Students Section -->
+<section id="students" class="students-section d-flex align-items-center justify-content-center text-center text-white">
+  <div class="overlay"></div>
+  <div class="content position-relative">
+    <h2 class="fw-bold text-warning mb-3">Our Students</h2>
+    <p class="lead">
+      At Oxford Heights School, our students are known for their curiosity, creativity, and commitment to excellence. 
+      We encourage every learner to explore their potential, work collaboratively, and achieve academic and personal growth.
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<!-- Attendance Section -->
+<section id="attendance" class="attendance-section py-5">
+  <div class="container text-center text-white">
+    <h2 class="fw-bold text-warning mb-4">Attendance</h2>
+    <p class="mb-5">
+      Our attendance system helps track student participation and punctuality with transparency and accuracy.
+    </p>
+
+    <!-- Attendance Table -->
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover text-white align-middle">
+        <thead class="table-warning text-dark">
+          <tr>
+            <th>Student Name</th>
+            <th>Grade</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ali Ahmed</td>
+            <td>Grade 8</td>
+            <td>17 Oct 2025</td>
+            <td><span class="badge bg-success">Present</span></td>
+          </tr>
+          <tr>
+            <td>Fatima Khan</td>
+            <td>Grade 9</td>
+            <td>17 Oct 2025</td>
+            <td><span class="badge bg-danger">Absent</span></td>
+          </tr>
+          <tr>
+            <td>Usman Malik</td>
+            <td>Grade 10</td>
+            <td>17 Oct 2025</td>
+            <td><span class="badge bg-success">Present</span></td>
+          </tr>
+          <tr>
+            <td>Ayesha Noor</td>
+            <td>Grade 7</td>
+            <td>17 Oct 2025</td>
+            <td><span class="badge bg-warning text-dark">Late</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<br>
+<br>
+<br>
+
+
+<!-- Exams Section -->
+<section id="exams" class="exams-section text-center text-white">
+  <div class="overlay"></div>
+  <div class="container position-relative py-5">
+    <h2 class="fw-bold text-warning mb-4">Examinations</h2>
+    <p class="lead mb-5 text-light">
+      At Oxford Heights School, we ensure fair and organized examinations that reflect true learning,
+      develop discipline, and build confidence for future achievements.
+    </p>
+
+    <div class="table-responsive">
+      <table class="table table-dark table-bordered align-middle">
+        <thead class="table-warning text-dark">
+          <tr>
+            <th scope="col">Exam Type</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>📅 <strong>Mid-Term Exams</strong></td>
+            <td>Conducted in November to assess ongoing progress.</td>
+          </tr>
+          <tr>
+            <td>🧾 <strong>Final Exams</strong></td>
+            <td>Held in March to evaluate annual academic performance.</td>
+          </tr>
+          <tr>
+            <td>🧠 <strong>Monthly Tests</strong></td>
+            <td>Regular assessments for continuous improvement.</td>
+          </tr>
+          <tr>
+            <td>🏅 <strong>Preparation Support</strong></td>
+            <td>Revision classes and practice papers provided for better results.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<br>
+<br>
+<br>
+<!-- Contact Section -->
+<section id="contact" class="contact-section py-5 text-light">
+  <div class="container">
+    <h2 class="text-center fw-bold text-warning mb-4">Contact Us</h2>
+    <p class="text-center text-light mb-5">
+      We'd love to hear from you! Reach out to us for any admissions, events, or general inquiries.
+    </p>
+
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-md-5">
+        <div class="p-4 bg-dark rounded shadow-sm h-100">
+          <h4 class="text-warning mb-3">Our Office</h4>
+          <p class="mb-2"><i class="bi bi-geo-alt-fill text-warning me-2"></i> 123 Oxford Heights Road, Karachi, Pakistan</p>
+          <p class="mb-2"><i class="bi bi-telephone-fill text-warning me-2"></i> +92 300 1234567</p>
+          <p class="mb-2"><i class="bi bi-envelope-fill text-warning me-2"></i> info@oxfordheights.edu.pk</p>
+          <hr class="text-secondary" />
+          <h5 class="text-warning mb-2">Office Hours</h5>
+          <p class="mb-0">Monday – Friday: 8:00 AM – 3:00 PM</p>
+          <p>Saturday: 9:00 AM – 12:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-7">
+        <div class="p-4 bg-dark rounded shadow-sm">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label text-warning">Full Name</label>
+              <input type="text" class="form-control bg-transparent text-light border-warning" id="name" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label text-warning">Email Address</label>
+              <input type="email" class="form-control bg-transparent text-light border-warning" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label text-warning">Message</label>
+              <textarea class="form-control bg-transparent text-light border-warning" id="message" rows="4" placeholder="Write your message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning text-dark fw-bold w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Bottom Footer -->
+<div class="bottom-footer text-center py-3">
+  <div class="container">
+    <p class="mb-0 text-light small">
+      © 2025 <span class="text-warning">Oxford Heights School</span> | 
+      <a href="#" class="text-warning text-decoration-none">Privacy Policy</a> | 
+      <a href="#" class="text-warning text-decoration-none">Terms of Service</a> | 
+      <a href="#" class="text-warning text-decoration-none">Help</a>
+    </p>
+  </div>
+</div>
+
+    
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script src="script.js"></script>
+</html>
